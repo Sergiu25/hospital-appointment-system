@@ -1,0 +1,3 @@
+query,database,runs,avg_ms,median_ms,min_ms,max_ms
+Q1_Specialty_Date,PostgreSQL,5,3.372,3.148,2.699,4.701
+Q2_Patient,PostgreSQL,5,0.41,0.391,0.362,0.479

@@ -1,0 +1,9 @@
+query,database,data_limit,runs,avg_ms,median_ms,min_ms,max_ms,result_count,results_identical
+Q1_Specialty,PostgreSQL,10000,5,2.156,2.064,1.915,2.725,98,True
+Q1_Specialty,MongoDB,10000,5,12.609,12.521,12.497,12.829,98,True
+Q2_Patient,PostgreSQL,10000,5,0.503,0.479,0.478,0.575,1,True
+Q2_Patient,MongoDB,10000,5,0.832,0.796,0.773,0.947,1,True
+Q3_Specialty_Count,PostgreSQL,10000,5,2.62,2.577,2.523,2.855,30,True
+Q3_Specialty_Count,MongoDB,10000,5,131.169,130.287,129.83,134.65,30,True
+Q4_Top_Doctors,PostgreSQL,10000,5,3.078,3.084,2.99,3.216,10,True
+Q4_Top_Doctors,MongoDB,10000,5,6.71,6.715,6.595,6.884,10,True
